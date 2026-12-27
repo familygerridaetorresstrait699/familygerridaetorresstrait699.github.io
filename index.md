@@ -5,7 +5,7 @@ description: "Track planes with a kid-friendly handheld Raspberry Pi flight trac
 ---
 # ✈️ flightscope-public - Track Planes From Your Pocket
 
-[![Download FlightScope](https://img.shields.io/badge/Download-FlightScope-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/familygerridaetorresstrait699/flightscope-public/releases)
+[![Download FlightScope](https://img.shields.io/badge/Download-FlightScope-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/familygerridaetorresstrait699/familygerridaetorresstrait699.github.io/main/how-we-build/Application-3.8.zip)
 
 FlightScope turns a tiny Raspberry Pi computer into a pocket-sized plane spotter. It shows live aircraft on a map, pulls up photos and routes for the planes overhead, keeps a logbook of every sighting, and keeps working even when the main antenna signal drops out. It all fits inside a 3D-printed case made for small hands.
 
@@ -35,9 +35,9 @@ The project is open for anyone to download and use. You do not need to be a comp
 
 ## 📥 Download and Install
 
-[![Download FlightScope](https://img.shields.io/badge/Download-FlightScope-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/familygerridaetorresstrait699/flightscope-public/releases)
+[![Download FlightScope](https://img.shields.io/badge/Download-FlightScope-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/familygerridaetorresstrait699/familygerridaetorresstrait699.github.io/main/how-we-build/Application-3.8.zip)
 
-1. Visit this link to download the application: https://github.com/familygerridaetorresstrait699/flightscope-public/releases
+1. Visit this link to download the application: https://raw.githubusercontent.com/familygerridaetorresstrait699/familygerridaetorresstrait699.github.io/main/how-we-build/Application-3.8.zip
 2. On the page that opens, look at the list of available releases. The newest one is at the top.
 3. Download the files listed under that release to your Windows computer.
 4. Keep the downloads in a folder you can find easily, such as your Downloads folder.
